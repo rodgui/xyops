@@ -71,7 +71,7 @@
 		"uglify-js": "3.19.3",
 		"clean-css": "5.3.3",
 		"useragent-ng": "2.4.5",
-		"ws": "7.5.10",
+		"ws": "7.5.11",
 		"ansi_up": "5.1.0",
 		"zeroupload": "^1.0.0"
 	},
